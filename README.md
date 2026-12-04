@@ -9,8 +9,7 @@
 <h2>Projects</h2>
 <a href="//" target="_BLANK">M2</a> - Website for M2, created with NEXTJS, ExpressJS and MongoDB - provided a website viewable way to see suggestions, tickets and more. - Not used for M2 anymore.<br>
 <a href="https://github.com/realmajed/TicketTool-" target="_BLANK">M2</a> - A closed source Discord Bot, using DiscordJS, MongoDB on par with Discordapplist<br>
-<a href="https://discord.gg/xKvG4W4X6d" target="_BLANK">Radio 24/7</a> - A closed source Discord Bot, using DiscordJS - plays over 90k+ Radio Stations<br>
-<a href="//radio.realmajed.com" target="_BLANK">Radio 24/7 Website</a> - A place where you can view info on how to use Radio 24/7<br>
+<a href="https://radio.realmajed.com/" target="_BLANK">Radio</a> · Discover internet radio stations and listen in sync with friends, right inside Discord.<br>
 <br><br><br>
 
 <!-- <h2> ⚡ Technologies </h2> -->
